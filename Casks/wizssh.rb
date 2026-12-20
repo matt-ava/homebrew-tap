@@ -1,9 +1,9 @@
 cask "wizssh" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "d4985e0e4c3e0c780c4d1ae0064526ac9f79df9171c60057c499d2721fa5abb4",
-         intel: "0b3ed2b25585ae6c5179455f8c85240ae4deb3497249157c4c8fa40d2472df4d"
+  version "0.3.0"
+  sha256 arm:   "3a82ae62735c609ad87ad79e0513a581193eb70654c934912d3bf57a304f8654",
+         intel: "a5936ecfa1afb571af3baf7197da5f9fb82437b9c056df909351992e724537c2"
 
   url "https://github.com/matt-ava/WizSSH/releases/download/v#{version}/WizSSH_#{version}_#{arch}.dmg"
   name "WizSSH"
